@@ -1,7 +1,9 @@
 **What We Did (Summary)**
+
 Provide a short narrative that briefly tells the project’s story. Add some color!
 
 **Relationship Status**
+
 Provide details on project-ending discussions with the client about future work for biz dev purposes, as well as a temperature check on the relationship’s health and the client’s level of satisfaction with Instrument.
 
 **Project Wins**
@@ -44,8 +46,8 @@ Name
 * Github repository (if applicable)
 
 **Artifacts**
-Attach SOW(s) and describe any discrepancies between the SOW and what was delivered
-Attach pitch deck(s) & details
-Attach & describe key strategy deliverables (approved strategic approach, other key decks)
-Attach & describe key creative deliverables (approved designs, etc.)
-Attach any other final deliverables
+* Attach SOW(s) and describe any discrepancies between the SOW and what was delivered
+* Attach pitch deck(s) & details
+* Attach & describe key strategy deliverables (approved strategic approach, other key decks)
+* Attach & describe key creative deliverables (approved designs, etc.)
+* Attach any other final deliverables
