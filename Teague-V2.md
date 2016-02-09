@@ -40,6 +40,5 @@ Sarah M
 
 **Artifacts**
 * SOW - We ultimately didn't complete the project as outlined, but have the decision to end the project well-documented in email.
-* 
 * UX Analysis/Strategic Approach Deck
 * Design Concepts we handed off
