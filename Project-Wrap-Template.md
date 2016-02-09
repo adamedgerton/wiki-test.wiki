@@ -22,11 +22,13 @@ Provide details on project-ending discussions with the client about future work 
 * Identify learnings from user testing
 
 **Instrument’s Team**
+
 Name
 * Role on the project
 * Other notes on specific knowledge & expertise on this project
 
 **Client’s Team**
+
 Name
 * Title
 * Email
@@ -35,6 +37,7 @@ Name
 * Other notes on working with this person
 
 **Vendors & Contractors**
+
 Name 
 * Context of their role on the project
 * Identify their deliverables
