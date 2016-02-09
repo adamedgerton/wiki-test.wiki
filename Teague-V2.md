@@ -18,6 +18,7 @@ Sarah and Keisha at Teague are both Instrument fans...
 * Identify learnings from user testing
 
 **Instrument’s Team**
+
 Adam Edgerton
 * Producer
 * Notes: Lots of conversations and context with Sarah. Can definitely shed some light on the outcome of the project.
@@ -27,6 +28,7 @@ Tristan Wood
 * Notes: Originally showed two concepts, then unified on a single direction. Tristan owned it on this one!
 
 **Client’s Team**
+
 Sarah M
 * Brand Communications Director
 * Email
