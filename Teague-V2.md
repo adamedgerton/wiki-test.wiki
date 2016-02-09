@@ -35,7 +35,7 @@ Sarah M
 * Sarah is great - no BS. approach and definitely the right type of internal advocate.
 
 **Links**
-* [Project on Courage](afp://courage._afpovertcp._tcp.local/Courage/Project Files/Current Projects/Teague/3. Teague 2.0)
+* [Project on Courage](file:///courage._afpovertcp._tcp.local/Courage/Project Files/Current Projects/Teague/3. Teague 2.0)
 * [Github repository](https://github.com/Instrument/teague-v2)
 
 **Artifacts**
